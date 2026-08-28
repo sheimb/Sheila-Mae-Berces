@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import AnimatedBackground from './components/AnimatedBackground'
 import About from './components/About'
 import Certifications from './components/Certifications'
@@ -37,6 +38,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <Analytics />
     </div>
   )
 }
